@@ -1,0 +1,96 @@
+body {
+  /* background-color: orange; */
+}
+
+h1 {
+  font-family: "Karantina", system-ui;
+  font-size: 96px;
+}
+
+.cool-font {
+  font-family: "Karantina", system-ui;
+}
+
+.header-hero {
+  min-height: 25em;
+  background-image: url("Hero Image.png");
+  /* calculates to 400px */
+}
+
+.spill-card {
+  /* NOTE position relative is usually the easier way to move an item "slightly" out-of-bounds */
+  /* position: relative; */
+  /* NOTE position absolute takes the element out of the HTML "Flow", which means it's ignored by all other elements */
+  position: absolute;
+  left: 0em;
+  bottom: -3em;
+  /* opacity: .5; */
+  /* left: ;
+  right: ;
+  bottom: ; */
+}
+
+.card img {
+  height: 10em;
+  object-fit: cover;
+  object-position: center;
+}
+
+.spill-card-holder {
+  /* NOTE position relative creates a new "Containing-Block" for absolute items to anchor to */
+  position: relative;
+  /* outline: 1px dashed red; */
+  height: 10px;
+}
+
+.padding-for-spill-card {
+  padding-top: 5em;
+}
+
+.mick-checkbox {
+  margin-bottom: .5em;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.micks-cool-button {
+  position: fixed;
+  z-index: 1;
+  bottom: 1em;
+  left: 1em;
+  width: 5em;
+}
+
+.micks-cool-sticky-top {
+  position: sticky;
+  top: 3em;
+}
+
+.micks-cool-font-size {
+  font-size: 1.15em;
+}
+
+/* .spill-card-offset { */
+/* position: absolute; */
+/* Takes the element, OUT of the HTML "flow" */
+/* opacity: .5; */
+/* } */
+
+/* NOTE helper to illustrate breakpoints */
+/* breakpoints line {
+  position: fixed;
+  width: 2px;
+  height: 100vh;
+  background-color: hotpink;
+  top: 0;
+}
+
+line.md {
+  left: 768px;
+}
+
+line.lg {
+  left: 992px;
+  background-color: limegreen;
+} */
